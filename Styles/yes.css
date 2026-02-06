@@ -64,3 +64,10 @@ body {
     align-items: center;
 }
 
+.corner-gif {
+  position: fixed;
+  top: 5px;
+  right:5px;
+  width: 220px;
+  z-index: 999;
+}
